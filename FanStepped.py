@@ -29,11 +29,11 @@ while 1:                                     # Execute loop forever
     elif temp > 60:
         fan.ChangeDutyCycle(85)
     elif temp > 50:
-        fan.ChangeDutyCycle(70)
+        fan.ChangeDutyCycle(80)
     elif temp > 40:
-        fan.ChangeDutyCycle(50)
+        fan.ChangeDutyCycle(70)
     elif temp > 32:
-        fan.ChangeDutyCycle(25)
+        fan.ChangeDutyCycle(35)
     elif temp > 25:
         fan.ChangeDutyCycle(15)
     else:
