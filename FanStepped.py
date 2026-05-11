@@ -24,18 +24,16 @@ def get_temp():                              # Function to read in the CPU tempe
 
 while 1:                                     # Execute loop forever
     temp = get_temp()                        # Get the current CPU temperature
-    if temp > 70:                            # Check temperature threshhold, in degrees celcius
-        fan.ChangeDutyCycle(100)             # Set fan duty based on temperature, 100 is max speed and 0 is min speed or off.
-    elif temp > 60:
-        fan.ChangeDutyCycle(85)
+    if temp > 60:
+        fan.ChangeDutyCycle(100)
     elif temp > 50:
-        fan.ChangeDutyCycle(70)
+        fan.ChangeDutyCycle(93)
+    elif temp > 44:
+        fan.ChangeDutyCycle(88)
     elif temp > 40:
-        fan.ChangeDutyCycle(50)
+        fan.ChangeDutyCycle(75)
     elif temp > 32:
-        fan.ChangeDutyCycle(25)
-    elif temp > 25:
-        fan.ChangeDutyCycle(15)
+        fan.ChangeDutyCycle(35)
     else:
         fan.ChangeDutyCycle(0)
     time.sleep(5)                            # Sleep for 5 seconds
